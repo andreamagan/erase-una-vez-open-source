@@ -1,6 +1,6 @@
 # Érase unha vez un proxecto Open Source
 
-Texto do conto tal como aparece na primeira edición en galego (2026).
+Texto do conto tal como aparece na versión 1.0 en galego (2027).
 Os comentarios `<!-- p. N -->` marcan a páxina do libro onde empeza
 cada fragmento; serven para cotexar coa maqueta e para traducir.
 
@@ -82,10 +82,10 @@ ensinoulle só tres, as que case todo o mundo usaba para empezar.
 <!-- p. 13 -->
 
 A primeira dicía: «Fai o que queiras cos planos: cópiaos, cámbiaos, fai
-caixas e vendeas. Só tes que deixar esta nota pegada neles, para que se
+caixas e véndeas. Só tes que deixar esta nota pegada neles, para que se
 saiba de quen saíron.» Esa era a MIT.
 
-A segunda dicía: «Fai o que queiras cos planos, incluída vender as
+A segunda dicía: «Fai o que queiras cos planos, incluído vender as
 caixas que fagas con eles. Pero se lle pasas a alguén unha caixa feita
 así, tes que darlle tamén os planos, coa mesma nota, para que poidan ver
 como está feita, e refacela se queren.» Así funciona a GPL.
@@ -100,10 +100,10 @@ Teky leunas amodo, unha por unha, e escolleu a segunda.
 Quería que calquera puidese facer o que quixese cos seus planos:
 cambialos, construír caixas con eles, vendelas coma Milo, sen que iso
 fose un problema, pero sen esquecer de onde saíran e que outros
-puideran ter os planos.
+puidesen ter os planos.
 
 E quería tamén que, se alguén cambiaba os planos á súa maneira e despois
-algo saía mal, coma lle pasara a Nina, a culpa non fose súa.
+algo saía mal, como lle pasara a Nina, a culpa non fose súa.
 
 A nota resolvía as dúas cousas á vez.
 
@@ -192,8 +192,7 @@ na caixa.
 
 **Dique**, un castor precavido que levaba sempre unha libretiña enriba
 para apuntar, avisou de que a caixa non aguantaba ben a auga cando
-chovía forte. Mellor sabelo antes de que fose un problema serio que
-despois.
+chovía forte. Mellor sabelo antes de que fose un problema serio.
 
 <!-- p. 21 -->
 
@@ -226,7 +225,7 @@ Así que, sen pedirlle permiso a ninguén nin facer ningún dano, fixeron
 unha copia dos planos e foron experimentar pola súa conta, á súa
 maneira, co que eles necesitaban. Pintaron a súa caixa de azul noite
 con estrelas, puxéronlle luces, cavaron un par de túneles secretos,
-engadiron unha trampela traseira e, por suposto, un caixón enteiro só
+engadiron unha trapela traseira e, por suposto, un caixón enteiro só
 para gardar cousas brillantes.
 
 Tras unhas cantas semanas experimentando, volveron ver a Teky. Non para
@@ -258,7 +257,7 @@ E funcionou mellor do que agardaba: á mañá seguinte xa había tres
 animais novos dispostos a botarlle unha man. O problema era que ningún
 sabía moi ben por onde comezar, e as dúbidas de todos —vellos e novos—
 seguían chegando amoreadas, notiña sobre notiña, no mesmo taboleiro
-desde onde Tui anunciara a caixa tempo atrás. O taboleiro, desbordado,
+onde Teky colgara os planos tempo atrás. O taboleiro, desbordado,
 empezaba a parecer máis un lío que unha axuda.
 
 Foi entón cando apareceu Norma, a formiga, sempre cun portapapeis baixo

@@ -1,8 +1,7 @@
 # The book
 
-One folder per language. `gl/` is the master: the text exactly as it
-appears in the preview edition (v0.1, test print, 2026), typos
-included — fixes go through issues so the next version picks them up.
+One folder per language. `gl/` is the master text (version 1.0). Fixes go
+through issues so the next version picks them up.
 
 | File | What it is | Pages |
 |---|---|---|
