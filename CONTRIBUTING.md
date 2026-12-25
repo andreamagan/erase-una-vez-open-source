@@ -13,8 +13,8 @@ This repository has **two kinds of content, under two different
 licenses**:
 
 - **Creative content** — the story text, the talk script, the
-  characters, the illustrations — is under **[CC BY-NC
-  4.0](LICENSE)** (Attribution-NonCommercial).
+  characters, the illustrations — is under **[CC BY-SA
+  4.0](LICENSE)** (Attribution-ShareAlike).
 - **Code** — the website and its scripts — is under
   **[MIT](LICENSE-CODE)**.
 
