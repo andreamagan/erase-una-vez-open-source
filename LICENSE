@@ -4,11 +4,11 @@ Copyright (c) 2026 Andrea Magán Rey
 This work — the story text, the talk script, the characters and the
 illustrations — is published under:
 
-    Creative Commons Attribution-NonCommercial 4.0 International
-    (CC BY-NC 4.0)
+    Creative Commons Attribution-ShareAlike 4.0 International
+    (CC BY-SA 4.0)
 
-    Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/deed.en
-    Legal code:             https://creativecommons.org/licenses/by-nc/4.0/legalcode
+    Human-readable summary: https://creativecommons.org/licenses/by-sa/4.0/deed.en
+    Legal code:             https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 The linked legal text is what governs. This summary does not replace it:
 
@@ -16,10 +16,14 @@ The linked legal text is what governs. This summary does not replace it:
     use it in a classroom, tell it in another talk.
   - You must give credit to the author, link to the license, and
     indicate if changes were made.
-  - You cannot use it for commercial purposes.
+  - You can use it commercially.
+  - If you adapt it, you must share your version under the same license.
 
 NOTE
 
 The software licenses explained INSIDE the story (MIT, GPL, Apache) are
 part of the narrative. They are not the license of this work — the
 license of this work is the one above.
+
+Versions published earlier under CC BY-NC 4.0, including the v0.1
+preview edition, remain available under those terms.

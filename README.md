@@ -32,12 +32,12 @@ anyone can find and use the project wherever they're from.
 ├── CONTRIBUTING.md      → how to help
 ├── CODE_OF_CONDUCT.md   → Norma's signs
 ├── SECURITY.md          → Gardián's mailbox
-├── LICENSE              → CC BY-NC 4.0 (story, script, illustrations)
+├── LICENSE              → CC BY-SA 4.0 (story, script, illustrations)
 ├── LICENSE-CODE         → MIT (website and scripts)
 ├── LICENSES/, REUSE.toml → full license texts + which applies where
 │
 ├── book/                → the book, one folder per language
-│   └── gl/              → master text (matches the printed book)
+│   └── gl/              → master text (version 1.0)
 ├── illustrations/       → the artwork, without text
 │   ├── scenes/          → book illustrations, by page
 │   ├── characters/      → character sheets
@@ -55,19 +55,13 @@ anyone can find and use the project wherever they're from.
 Two licenses for two different things — see
 [CONTRIBUTING.md](CONTRIBUTING.md#first-two-licenses) for the detail:
 
-- **Content** (story, script, characters, illustrations): [CC BY-NC
-  4.0](LICENSE). Free to share, translate and adapt for non-commercial
-  use, with attribution.
+- **Content** (story, script, characters, illustrations): [CC BY-SA
+  4.0](LICENSE). Free to share, translate and adapt, commercially too,
+  with attribution and under the same license.
 - **Code** (website and scripts): [MIT](LICENSE-CODE).
 
-**Open in spirit, not "open source" by the book.** Strictly speaking,
-the Open Source Definition doesn't allow restricting commercial use, so
-a CC BY-NC work isn't open source. That's deliberate: anyone can read,
-tell, translate and adapt this story for free, but nobody can sell it.
-The preview print calls the book "open
-source": that's on the
-[errata list](https://github.com/andreamagan/erase-una-vez-open-source/issues?q=is%3Aissue+errata)
-for the next version.
+The v0.1 preview edition was published under CC BY-NC 4.0, and copies of
+it keep those terms.
 
 The licenses explained *inside* the story (MIT, GPL, Apache) are part
 of the narrative, not the license of this work.

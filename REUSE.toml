@@ -18,7 +18,7 @@ path = [
   "site/conto/pages/**",
 ]
 SPDX-FileCopyrightText = "2026 Andrea Magán Rey"
-SPDX-License-Identifier = "CC-BY-NC-4.0"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 # Code: website, Pages setup and scripts
 [[annotations]]
@@ -61,7 +61,7 @@ path = [
 ]
 SPDX-FileCopyrightText = "2026 Andrea Magán Rey"
 SPDX-FileContributor = ["2026 Mónica Pérez Sueiro (proofreader)"]
-SPDX-License-Identifier = "CC-BY-NC-4.0"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 # Fonts embedded in the slides and the website
 [[annotations]]

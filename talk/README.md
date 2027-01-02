@@ -9,9 +9,9 @@ given in one language, stated at the top of its script.
 
 ## Giving this talk yourself
 
-You're welcome to. The script and illustrations are under [CC BY-NC
+You're welcome to. The script and illustrations are under [CC BY-SA
 4.0](../LICENSE): reuse, adapt and translate them freely, crediting the
-author.
+author and sharing your version under the same license.
 
 - **The script** — `guion.md` is exactly what's read aloud, slide by
   slide. The headings only match each part with its slide; the story is

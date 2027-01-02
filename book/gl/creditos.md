@@ -6,11 +6,13 @@
 
 Texto e ilustracións: Andrea Magán Rey
 
+Revisión lingüística: Mónica Pérez Sueiro
+
 © 2026 Andrea Magán Rey
 
-Este libro é aberto, baixo licenza CC BY-NC 4.0.
+Este libro é aberto e publícase baixo licenza CC BY-SA 4.0.
 
 Texto e ilustracións dispoñibles en:
 github.com/andreamagan/erase-una-vez-open-source
 
-Edición de proba (v0.1), 2026. Exemplares non venais.
+Primeira edición (v1.0), 2027.
