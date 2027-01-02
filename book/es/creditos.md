@@ -8,7 +8,7 @@ Texto e ilustraciones: Andrea Magán Rey
 
 Traducción al castellano: Rafael Soler
 
-Revisión de la traducción: fcoveram y Andrea Magán Rey
+Revisión de la traducción: Francisco Vera y Andrea Magán Rey
 
 © 2026 Andrea Magán Rey
 
