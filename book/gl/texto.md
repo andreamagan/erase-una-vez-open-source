@@ -249,7 +249,7 @@ cada vez que algo fallaba, TODO o mundo acababa mirando para Teky.
 
 <!-- p. 26 -->
 
-Ela non daba abasto respondendo dúbidas ela soa, a todas horas, para
+Non daba abasto respondendo dúbidas ela soa, a todas horas, para
 todo o bosque. Así que unha tarde colgou, xunto aos planos xa case
 gastados de tanto copiarse, un cartel novo que dicía: «Búscase axuda.»
 
