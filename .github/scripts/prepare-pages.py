@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Prepare this static site for GitHub Pages project URLs and custom domains.
 
-Besides copying site/, it builds the text-only version of the story
-(conto/texto.html) from book/gl/, so the book text has a single source.
+Besides copying site/, it builds the text-only versions of the story
+(conto/texto.html, conto/texto-es.html) from book/gl/ and book/es/, so the
+book text has a single source.
 """
 from html import escape
 from pathlib import Path
@@ -18,7 +19,7 @@ destination = Path(sys.argv[2]).resolve()
 # {{site_url}} (used by social-media preview tags) gets the full URL.
 site_url = sys.argv[3].rstrip("/") if len(sys.argv) > 3 else ""
 prefix = urlparse(site_url).path.rstrip("/")
-book = Path(__file__).resolve().parents[2] / "book" / "gl"
+books = Path(__file__).resolve().parents[2] / "book"
 
 # Order of the text-only page: the same order as in the printed book.
 BOOK_PARTS = ["dedicatoria.md", "texto.md", "do-pobo-ao-proxecto.md",
@@ -58,12 +59,14 @@ if destination.exists():
     shutil.rmtree(destination)
 shutil.copytree(source, destination)
 
-parts = "\n".join(markdown_to_html((book / name).read_text(encoding="utf-8"))
-                  for name in BOOK_PARTS)
-template = (destination / "conto" / "texto.template.html").read_text(encoding="utf-8")
-(destination / "conto" / "texto.html").write_text(
-    template.replace("<!-- BOOK_TEXT -->", parts), encoding="utf-8")
-(destination / "conto" / "texto.template.html").unlink()
+for language, name in (("gl", "texto"), ("es", "texto-es")):
+    parts = "\n".join(markdown_to_html((books / language / part).read_text(encoding="utf-8"))
+                      for part in BOOK_PARTS)
+    template = destination / "conto" / f"{name}.template.html"
+    (destination / "conto" / f"{name}.html").write_text(
+        template.read_text(encoding="utf-8").replace("<!-- BOOK_TEXT -->", parts),
+        encoding="utf-8")
+    template.unlink()
 
 root_path = re.compile(r"(?<![A-Za-z0-9:])/(?:assets|conto|charla|style[.]css|hand[.]css|favicon[.]png|apple-touch-icon[.]png)(?=/|[^A-Za-z0-9_-]|$)")
 for path in destination.rglob("*"):
