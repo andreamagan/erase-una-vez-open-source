@@ -31,6 +31,12 @@ def inline(text):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
 
 
+def drop_editor_note(markdown):
+    """texto.md opens with a note for editors and translators, between the
+    title and the first page marker. Keep the title, not the note."""
+    return re.sub(r"\A(#[^\n]*\n).*?(?=^<!-- p\. \d)", r"\1\n", markdown, flags=re.S | re.M)
+
+
 def markdown_to_html(markdown):
     """Tiny converter for the subset used in book/: headings, paragraphs,
     bold, tables. HTML comments (page markers) are dropped."""
@@ -60,7 +66,7 @@ if destination.exists():
 shutil.copytree(source, destination)
 
 for language, name in (("gl", "texto"), ("es", "texto-es")):
-    parts = "\n".join(markdown_to_html((books / language / part).read_text(encoding="utf-8"))
+    parts = "\n".join(markdown_to_html(drop_editor_note((books / language / part).read_text(encoding="utf-8")))
                       for part in BOOK_PARTS)
     template = destination / "conto" / f"{name}.template.html"
     (destination / "conto" / f"{name}.html").write_text(
