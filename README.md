@@ -11,11 +11,12 @@ the illustrations and the website.
 
 ## Status
 
-- **The book**: preview edition (v0.1) in Galician, 36 pages. A small
-  test print exists — not for sale, no ISBN — to share at the talk and
-  gather feedback before a first proper edition. You can
+- **The book**: v1.0, 36 pages, in Galician. You can
   [flip through it online](https://eraseunavezopensource.org/conto/).
-  A Spanish translation is open to contributors.
+  A preview edition (v0.1) had a small test print for the talk.
+- **Translations**: the story's text is also available
+  [in Spanish](https://eraseunavezopensource.org/conto/texto-es.html).
+  Other languages are welcome.
 - **The talk**: WordCamp Galicia, 16–18 October 2026, A Coruña. Given
   in Galician, 10 minutes.
 

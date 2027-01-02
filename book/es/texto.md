@@ -1,6 +1,6 @@
-# Érase unha vez un proxecto Open Source
+# Érase una vez un proyecto Open Source
 
-Texto del cuento tal como aparece en la primera edición en gallego (2026).
+Traducción al castellano del cuento, versión 1.0 (2027).
 Los comentarios `<!-- p. N -->` marcan la página del libro donde empieza
 cada fragmento; sirven para cotejar con la maqueta y para traducir.
 
@@ -85,7 +85,7 @@ La primera decía: «Haz lo que quieras con los planos: cópialos, cámbialos,
 haz cajas y véndelas. Solo tienes que dejar esta nota pegada en ellos, para
 que se sepa de quién salieron.» Esa era la MIT.
 
-La segunda decía: «Haz lo que quieras con los planos, incluida vender las
+La segunda decía: «Haz lo que quieras con los planos, incluido vender las
 cajas que hagas con ellos. Pero si le pasas a alguien una caja hecha
 así, tienes que darle también los planos, con la misma nota, para que puedan
 ver cómo está hecha, y rehacerla si quieren.» Así funciona la GPL.
@@ -191,13 +191,12 @@ pintó unas señales de colores para que se viese mejor por dónde se entraba
 en la caja.
 
 **Dique**, un castor precavido que llevaba siempre una libreta encima
-para apuntar qué, avisó de que la caja no aguantaba bien el agua cuando
-llovía fuerte —mejor saberlo antes de que fuese un problema serio que
-después—.
+para apuntar, avisó de que la caja no aguantaba bien el agua cuando
+llovía fuerte. Mejor saberlo antes de que fuese un problema serio.
 
 <!-- p. 21 -->
 
-**Babel**, un loro de colores vivos y muy gesticulador, tradujo las
+**Babel**, un loro de colores vivos y muy expresivo, tradujo las
 instrucciones a otro idioma del bosque, para que quien no entendiese el
 primero pudiese entenderlas igual.
 
@@ -208,9 +207,9 @@ terminó con un cierre para evitar maleantes.
 
 Cada uno aportó una cosa pequeña de lo que sabía hacer, sin que nadie
 se lo pidiera. Teky se dio cuenta de que no tenía que saber de todo, ni que
-todos supiesen hacer lo mismo que ella:
+todos supiesen hacer lo mismo que ella.
 
-cada ayuda, por pequeña o invisible que fuese, hacía la caja un poco
+Cada ayuda, por pequeña o invisible que fuese, hacía la caja un poco
 mejor.
 
 <!-- p. 23 -->
@@ -246,19 +245,19 @@ En verano, la caja de Teky ya era famosa por todo el bosque. Había cajas
 en los árboles, cajas escondidas en las cuevas, cajas en los tejados. Cada
 animal la había hecho un poco suya. Pero había un problema:
 
-cada vez que algo fallaba, TODO el mundo acababa mirando hacia Teky.
+cada vez que algo fallaba, TODO el mundo acababa mirando a Teky.
 
 <!-- p. 26 -->
 
-Ella no daba abasto respondiendo dudas ella sola, a todas horas, para
+No daba abasto respondiendo dudas ella sola, a todas horas, para
 todo el bosque. Así que una tarde colgó, junto a los planos ya casi
 gastados de tanto copiarse, un cartel nuevo que decía: «Se busca ayuda.»
 
 Y funcionó mejor de lo que esperaba: a la mañana siguiente ya había tres
 animales nuevos dispuestos a echarle una mano. El problema era que ninguno
-sabía muy bien por dónde comenzar, y las dudas de todos —viejos y nuevos—
+sabía muy bien por dónde empezar, y las dudas de todos —viejos y nuevos—
 seguían llegando amontonadas, notita sobre notita, en el mismo tablero
-desde donde Tui había anunciado la caja tiempo atrás. El tablero, desbordado,
+donde Teky había colgado los planos tiempo atrás. El tablero, desbordado,
 empezaba a parecer más un lío que una ayuda.
 
 Fue entonces cuando apareció Norma, la hormiga, siempre con un portapapeles bajo
